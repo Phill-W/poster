@@ -1,0 +1,9 @@
+export const DEFAULT_CANVAS_WIDTH = 600;
+export const DEFAULT_CANVAS_HEIGHT = 800;
+export const MIN_CANVAS_SIZE = 100;
+export const MAX_CANVAS_SIZE = 3000;
+export const DEFAULT_BACKGROUND_COLOR = "#ffffff";
+export const DEFAULT_ZOOM = 1;
+export const MIN_ZOOM = 0.25;
+export const MAX_ZOOM = 2;
+export const ZOOM_STEP = 0.01;

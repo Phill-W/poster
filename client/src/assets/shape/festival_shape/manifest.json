@@ -1,0 +1,134 @@
+[
+  {
+    "file": "qixi_valentines_day.svg",
+    "name": "七夕情人节",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "yuanxiao_lantern_festival.svg",
+    "name": "元宵节",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "shuangjiang_frost_descent.svg",
+    "name": "霜降",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "lantern_denglong.svg",
+    "name": "灯笼",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "womens_day_38.svg",
+    "name": "妇女节 3.8",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "qingming_horizontal.svg",
+    "name": "清明节横版",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "qingming_vertical.svg",
+    "name": "清明竖版",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "love_520.svg",
+    "name": "520",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "childrens_day_61.svg",
+    "name": "六一儿童节",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "duanwu_dragon_boat_festival.svg",
+    "name": "端午节",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "national_day_guoqing.svg",
+    "name": "国庆华诞",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "teachers_day_ganenjiaoshijie.svg",
+    "name": "感恩教师节",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "moon_yueliang.svg",
+    "name": "月亮",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "jade_rabbit_yutu.svg",
+    "name": "玉兔",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "zongzi_zongzi.svg",
+    "name": "粽子",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "mooncake_yuebing.svg",
+    "name": "月饼",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "flower_huaduo.svg",
+    "name": "花朵",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "firework_yanhua.svg",
+    "name": "烟花",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "balloon_qiqiu.svg",
+    "name": "气球",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "gift_liwu.svg",
+    "name": "礼物",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "heart_aixin.svg",
+    "name": "爱心",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  },
+  {
+    "file": "snowflake_xuehua.svg",
+    "name": "雪花",
+    "color": "currentColor",
+    "defaultColor": "#ec008c"
+  }
+]
